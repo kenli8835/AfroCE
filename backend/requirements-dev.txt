@@ -1,0 +1,4 @@
+# Optional desktop packaging & PDF visual test dependencies
+pywebview>=6.0
+pyinstaller>=6.10
+pymupdf>=1.24

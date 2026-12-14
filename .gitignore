@@ -1,0 +1,43 @@
+# Node / Frontend
+node_modules/
+dist/
+*.local
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Build & Release artifacts
+build/
+release/
+release-candidate/
+*.exe
+*.spec
+*.zip
+*.sha256
+
+# Local runtime data & test archives (never commit user/lab data)
+CE测试档案/
+模拟测试档案/
+limits/
+factors/
+configures/
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.log
+.env
+.env.*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
